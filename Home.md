@@ -1,14 +1,1 @@
-Welcome to the FalseJS wiki!
-
-## Installing
-
-Install FalseJS using NPM:
-```bash
-$ npm install falsejs
-```
-
-Using Yarn:
-```bash
-$ yarn add falsejs
-```
-
+The documentation is in the README, not the wiki. go back
